@@ -34,7 +34,7 @@ title: Stash-box instances
 
     ---
 
-    [:octicons-link-16: Website](https://pmvstash.org){:target="_blank"} ⋅ [:fontawesome-regular-file-lines: Guidelines](https://blog.pmvstash.org/guidelines){:target="_blank"} ⋅ [:simple-discord: Discord](https://discord.gg/qGbs8kvpVk){:target="_blank"} ⋅ [:material-api: Endpoint `https://pmvstash.org/graphql`]() ⋅ [:fontawesome-solid-unlock-keyhole: Join](https://blog.pmvstash.org){:target="_blank"}
+    [:octicons-link-16: Website](https://pmvstash.org){:target="_blank"} ⋅ [:fontawesome-regular-file-lines: Guidelines (archive)](https://archive.is/m9v2v){:target="_blank"} ⋅ [:simple-discord: Discord](https://discord.gg/qGbs8kvpVk){:target="_blank"} ⋅ [:material-api: Endpoint `https://pmvstash.org/graphql`]() ⋅ [:fontawesome-solid-unlock-keyhole: Join](https://blog.pmvstash.org){:target="_blank"}
 
 </div>
 
